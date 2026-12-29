@@ -2,7 +2,7 @@
 
 [![Literess MCP connector](https://glama.ai/mcp/connectors/com.literess/literess/badges/score.svg)](https://glama.ai/mcp/connectors/com.literess/literess)
 
-[Literess](https://literess.com) is a writing companion for long manuscripts: she reads the whole book, comments in the margin and suggests edits the writer accepts or rejects. This remote MCP server lets Claude, ChatGPT, Cursor or any MCP client work in a writer's Literess workspace: read documents, leave comments, suggest tracked edits, keep todos and talk with Literess in the chat.
+[Literess](https://literess.com) is an AI literary editor. She reads your whole book, shows you where the story slips, and works through the fixes with you. This remote MCP server lets Claude, ChatGPT, Cursor or any MCP client work in a writer's Literess workspace: read documents, leave comments, suggest tracked edits, keep todos and talk with Literess in the chat.
 
 - **Endpoint:** `https://write.literess.com/mcp` (Streamable HTTP)
 - **Sign-in:** OAuth 2.1 with dynamic client registration. The first connection opens a browser window where the writer signs in and approves access. `initialize` and `tools/list` answer without sign-in, so you can see the tools first.
